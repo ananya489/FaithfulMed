@@ -1,4 +1,4 @@
-# FaithfulMed
+# FaithfulMed :
 
 ## Evidence-Grounded Medical Question Answering and Claim Extraction
 
