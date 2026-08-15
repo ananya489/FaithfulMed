@@ -1,7 +1,4 @@
 # FaithfulMed :
-
-
-
 ## Evidence-Grounded Medical Question Answering and Claim Extraction
 
 FaithfulMed is a medical Retrieval-Augmented Generation (RAG) system designed to generate evidence-grounded answers and explanations for medical questions.
