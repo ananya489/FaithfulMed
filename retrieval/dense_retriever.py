@@ -14,7 +14,7 @@ class DenseRetriever:
         )
 
         self.collection = self.client.get_collection(
-            "faithfulmed_corpus"
+            "faithfulmed_full"
         )
 
         print("Loading embedding model...")

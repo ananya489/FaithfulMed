@@ -5,6 +5,8 @@ __pycache__/
 *.pyd
 
 # Virtual Environment
+# Virtual Environment
+.venv/
 venv/
 .env
 

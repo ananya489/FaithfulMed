@@ -1,6 +1,6 @@
 import pickle
 import chromadb
-
+import time
 from sentence_transformers import SentenceTransformer
 
 
@@ -15,7 +15,7 @@ class HybridRetriever:
         )
 
         self.collection = self.client.get_collection(
-            "faithfulmed_corpus"
+            "faithfulmed_full"
         )
 
         print("Loading BM25...")
